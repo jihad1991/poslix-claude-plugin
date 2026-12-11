@@ -1,0 +1,19 @@
+{
+  "name": "poslix",
+  "displayName": "Poslix",
+  "version": "1.0.0",
+  "description": "Run your Poslix point of sale from a conversation: sales, stock, products, customers and suppliers, with every change previewed and approved by you first.",
+  "author": {
+    "name": "Poslix",
+    "url": "https://poslix.net"
+  },
+  "homepage": "https://poslix.net",
+  "repository": "https://github.com/jihad1991/poslix-claude-plugin",
+  "license": "MIT",
+  "keywords": ["pos", "point-of-sale", "retail", "restaurant", "inventory", "sales", "accounting"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://poslix.net/help",
+  "supportUrl": "https://poslix.net/contact",
+  "privacyPolicyUrl": "https://poslix.net/privacy",
+  "termsOfServiceUrl": "https://poslix.net/terms"
+}

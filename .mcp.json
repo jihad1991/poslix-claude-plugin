@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "poslix": {
+      "type": "http",
+      "url": "https://mcp.poslix.net/mcp"
+    }
+  }
+}
