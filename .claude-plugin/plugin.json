@@ -1,7 +1,7 @@
 {
   "name": "poslix",
   "displayName": "Poslix",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your Poslix point of sale from a conversation: sales, stock, products, customers and suppliers, with every change previewed and approved by you first.",
   "author": {
     "name": "Poslix",

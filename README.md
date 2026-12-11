@@ -22,7 +22,7 @@ Get work done, with your approval on every change:
 
 ## What is in the plugin
 
-**One connector.** The Poslix MCP server at `https://mcp.poslix.net/mcp`, declared in `.mcp.json`. It offers 15 read tools and 16 write tools.
+**One connector.** It links Claude to the Poslix server and offers 15 read tools and 16 write tools.
 
 **Five skills.**
 
@@ -40,7 +40,7 @@ You need a Poslix store. If you do not have one, start at [poslix.net](https://p
 
 1. In Poslix, open **Integrations** and switch on **Claude & ChatGPT**. The connector is off until the store owner turns it on.
 2. Install this plugin in Claude.
-3. The first time Claude uses Poslix, a sign-in page opens. Enter your store (workspace) name, then your Poslix username and password, and choose what to allow:
+3. The first time Claude uses Poslix, a Poslix sign-in page opens. Enter your store (workspace) name, sign in as you do in Poslix, and choose what to allow:
    - **Read** is always included.
    - **Write** is optional. Leave it off and Claude can only look, never change.
 
@@ -48,16 +48,16 @@ To disconnect, switch the connector off in Poslix under Integrations. Access sto
 
 ## How changes are kept safe
 
-Nothing in your store changes in one step. Every write tool first returns a preview of exactly what it would do, together with a confirmation token that is valid for five minutes and tied to those exact details. Claude shows you the preview and only goes ahead when you say yes. A token cannot be reused, and changing any detail cancels it.
+Nothing in your store changes in one step. Every write tool first returns a preview of exactly what it would do, together with a one-time confirmation code that is valid for five minutes and tied to those exact details. Claude shows you the preview and only goes ahead when you say yes. A code cannot be reused, and changing any detail cancels it.
 
 Recording an expense or a customer payment is bookkeeping only. It posts an entry in your store's books. It never moves, charges or collects real money.
 
 ## What the plugin runs, sends and fetches
 
-- The plugin contains no code, hooks or scripts. It is one connector declaration and five skill files written in plain Markdown.
-- It makes network requests to one host only: `mcp.poslix.net`, over HTTPS.
-- Sign-in uses OAuth 2.1 with PKCE. Your Poslix password is typed on the Poslix sign-in page and is never seen by Claude or stored by the plugin. The plugin holds no API keys or credentials.
-- Each connection is locked to one store. A token issued for one store cannot read or change another.
+- The plugin runs nothing on your computer. It is one connector and five skill files written in plain Markdown.
+- It talks to one place only: the Poslix server, over an encrypted connection.
+- You sign in on a Poslix page. What you type there is never seen by Claude and never kept by the plugin.
+- Each connection is locked to one store. A connection made for one store cannot read or change another.
 - Tool results (for example sales totals, product names, customer names and balances) are returned to Claude so it can answer you. They are handled under the terms of your Claude account.
 
 ## Privacy, terms and support
