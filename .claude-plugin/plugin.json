@@ -11,7 +11,7 @@
   "repository": "https://github.com/jihad1991/poslix-claude-plugin",
   "license": "MIT",
   "keywords": ["pos", "point-of-sale", "retail", "restaurant", "inventory", "sales", "accounting"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://poslix.net/help",
   "supportUrl": "https://poslix.net/contact",
   "privacyPolicyUrl": "https://poslix.net/privacy",
